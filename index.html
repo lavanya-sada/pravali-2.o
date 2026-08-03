@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS | Next-Gen Gaming Studio & Esports</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome for Gaming Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="#" class="logo">
+        <i class="fas fa-gamepad"></i> NEXUS<span>STUDIOS</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#games">Games</a>
+        <a href="#esports">Esports</a>
+        <a href="#stats">Studio Stats</a>
+        <a href="#news">News</a>
+        <a href="#community">Community</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-glow" id="playNowBtn"><i class="fas fa-bolt"></i> Play Free</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge"><i class="fas fa-fire"></i> New Release Available Now</span>
+      <h1>NEXT-GEN IMMERSION HAS ARRIVED</h1>
+      <p>Explore groundbreaking AAA titles, compete in global esports leagues, and join millions of active players worldwide.</p>
+      <div class="hero-actions">
+        <a href="#games" class="btn btn-primary"><i class="fas fa-download"></i> Explore Games</a>
+        <a href="#esports" class="btn btn-outline"><i class="fas fa-trophy"></i> View Esports</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO STATS BAR -->
+  <section id="stats" class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <i class="fas fa-users stat-icon"></i>
+        <h2>50M+</h2>
+        <p>Active Monthly Players</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-globe stat-icon"></i>
+        <h2>120+</h2>
+        <p>Countries Connected</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-award stat-icon"></i>
+        <h2>15</h2>
+        <p>Game of the Year Awards</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-coins stat-icon"></i>
+        <h2>$10M</h2>
+        <p>Esports Prize Pools</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED GAMES SECTION -->
+  <section id="games" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="subheading">OUR PORTFOLIO</span>
+          <h2>Featured Games</h2>
+        </div>
+        <div class="filter-tabs">
+          <button class="tab-btn active" data-filter="all">All</button>
+          <button class="tab-btn" data-filter="action">Action / RPG</button>
+          <button class="tab-btn" data-filter="fps">FPS / Competitive</button>
+          <button class="tab-btn" data-filter="sci-fi">Sci-Fi</button>
+        </div>
+      </div>
+
+      <div class="games-grid">
+        <!-- Game Card 1 -->
+        <div class="game-card" data-category="action">
+          <div class="card-image">
+            <img src="https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2018/08/Cyberpunk-2077.jpg?q=50&fit=crop&w=825&dpr=1.5" alt="Cyber Overdrive">
+            <span class="game-tag">RPG</span>
+          </div>
+          <div class="card-body">
+            <h3>Cyber Overdrive 2077</h3>
+            <p>An open-world futuristic RPG packed with immersive storylines and high-tech combat.</p>
+            <div class="card-footer">
+              <span class="platform-icons">
+                <i class="fab fa-playstation"></i>
+                <i class="fab fa-xbox"></i>
+                <i class="fas fa-desktop"></i>
+              </span>
+              <a href="#" class="btn-text">Play Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Game Card 2 -->
+        <div class="game-card" data-category="sci-fi">
+          <div class="card-image">
+            <img src="https://preview.redd.it/its-often-overlooked-but-i-really-love-the-cover-art-for-v0-cv5gqmjzutod1.png?width=640&crop=smart&auto=webp&s=91ebb0b72a760cab08d15c3576beb71f6a9e5043" alt="Starfield Odyssey">
+            <span class="game-tag">Sci-Fi</span>
+          </div>
+          <div class="card-body">
+            <h3>Star Odyssey</h3>
+            <p>Traverse distant solar systems, build space stations, and discover uncharted planets.</p>
+            <div class="card-footer">
+              <span class="platform-icons">
+                <i class="fab fa-xbox"></i>
+                <i class="fas fa-desktop"></i>
+              </span>
+              <a href="#" class="btn-text">Play Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Game Card 3 -->
+        <div class="game-card" data-category="fps">
+          <div class="card-image">
+            <img src="https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/560aee77c15873ac2b801c5d9b8295b844852759-1920x1280.jpg" alt="Valorant Protocol">
+            <span class="game-tag">FPS</span>
+          </div>
+          <div class="card-body">
+            <h3>Vanguard Tactics</h3>
+            <p>Tactical 5v5 character-based shooter engineered for ultra-fast competitive esports.</p>
+            <div class="card-footer">
+              <span class="platform-icons">
+                <i class="fas fa-desktop"></i>
+              </span>
+              <a href="#" class="btn-text">Play Free <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPORTS ARENA SECTION -->
+  <section id="esports" class="section bg-darker">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="subheading">COMPETITIVE ARENA</span>
+        <h2>Global Esports Tournaments</h2>
+        <p>Watch live streams or register your squad to battle for global supremacy.</p>
+      </div>
+
+      <div class="esports-container">
+        <div class="esports-featured">
+          <img src="https://media.texaslifestylemag.com/wp-content/uploads/2024/09/18082150/01.-20240908_FNCSGC2024_Michal_Konkol-45-scaled.jpg" alt="Global Esports Arena">
+          <div class="live-indicator"><span class="pulse"></span> LIVE NOW</div>
+        </div>
+
+        <div class="tournament-list">
+          <div class="tournament-card">
+            <div class="tournament-info">
+              <span class="date">OCT 12-15, 2026</span>
+              <h4>Apex Masters Championship</h4>
+              <p>Prize Pool: <strong>$2,500,000</strong></p>
+            </div>
+            <button class="btn btn-outline-sm">Register Team</button>
+          </div>
+
+          <div class="tournament-card">
+            <div class="tournament-info">
+              <span class="date">NOV 04, 2026</span>
+              <h4>Valorant Global Showdown</h4>
+              <p>Prize Pool: <strong>$1,200,000</strong></p>
+            </div>
+            <button class="btn btn-outline-sm">Watch Stream</button>
+          </div>
+
+          <div class="tournament-card">
+            <div class="tournament-info">
+              <span class="date">DEC 01, 2026</span>
+              <h4>Cyber Winter Open</h4>
+              <p>Prize Pool: <strong>$500,000</strong></p>
+            </div>
+            <button class="btn btn-outline-sm">Register Team</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS & ARTICLES SECTION -->
+  <section id="news" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="subheading">PRESS & UPDATES</span>
+          <h2>Latest Gaming News</h2>
+        </div>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-category">Patch Notes</span>
+          <h3>Cyber Overdrive v2.4 Major Update Released</h3>
+          <p>Ray-tracing improvements, brand new weapons, and an expanded story mission arc are now live.</p>
+          <span class="news-date">August 02, 2026</span>
+        </article>
+
+        <article class="news-card">
+          <span class="news-category">Industry</span>
+          <h3>Nexus Studios Unveils Unreal Engine 5.4 Roadmap</h3>
+          <p>Discover how our developers are pushing graphical fidelity with custom nanite technology.</p>
+          <span class="news-date">July 28, 2026</span>
+        </article>
+
+        <article class="news-card">
+          <span class="news-category">Community</span>
+          <h3>Season 4 Battle Pass & Rewards Preview</h3>
+          <p>Unlock legendary skins, emote packs, and exclusive weapon blueprints starting next week.</p>
+          <span class="news-date">July 20, 2026</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="community" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#" class="logo">
+          <i class="fas fa-gamepad"></i> NEXUS<span>STUDIOS</span>
+        </a>
+        <p>Architects of next-generation virtual worlds and global competitive entertainment.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-discord"></i></a>
+          <a href="#"><i class="fab fa-twitch"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Games</h4>
+        <ul>
+          <li><a href="#">Cyber Overdrive 2077</a></li>
+          <li><a href="#">Star Odyssey</a></li>
+          <li><a href="#">Vanguard Tactics</a></li>
+          <li><a href="#">Upcoming Titles</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Esports</h4>
+        <ul>
+          <li><a href="#">Tournaments</a></li>
+          <li><a href="#">Leaderboards</a></li>
+          <li><a href="#">Rules & Guidelines</a></li>
+          <li><a href="#">Partner Teams</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Get instant updates on patch notes, beta testing, and tournaments.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to NEXUS Gaming updates!');">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-glow"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 NEXUS Gaming Studios. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<footer class="footer">
+
+  <h2><p class="copyright">© 2026 Campus Market</p></h2>
+
+  <h3>Team Members</h3>
+
+  <div class="team-container">
+
+    <div class="team-card">
+      <p>Lavanya</p>
+    </div>
+
+    <div class="team-card">
+      <p>Jayanthi</p>
+    </div>
+
+    <div class="team-card">
+      <p>Pravalika</p>
+    </div>
+
+  </div>
+
+  
+
+</footer>
